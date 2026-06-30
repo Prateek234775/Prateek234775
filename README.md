@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prateek Kumar Kuntal 👋
+
+2nd Year B.Tech AIML Student — building AI applications and documenting the journey.
+
+**Currently building:** [PDF Study Assistant](https://github.com/Prateek234775/genai-learning-journey/tree/main/Week7-Project/pdf_study_assistant) — a RAG chatbot (LangChain + Groq + FAISS + Streamlit)
+
+🔗 [Live Demo]([https://your-app.streamlit.app](https://pdf-study-assistant-prateek.streamlit.app/)) · [HuggingFace](https://huggingface.co/spaces/prateek5470/pdf-study-assistant) · [Full Journey](https://github.com/Prateek234775/genai-learning-journey)
+
+**Stack:** Python · PyTorch · LangChain · HuggingFace · Streamlit
+
+[LinkedIn](www.linkedin.com/in/prateek-kuntal-3886a7281) · [Kaggle](https://www.kaggle.com/prateekkumarkuntal) 👋
 
 <!--
 **Prateek234775/Prateek234775** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
